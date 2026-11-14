@@ -11,4 +11,4 @@ imc = altura / peso
 
 
 # saida
-print(F"calcular imc {nome}")
+print(F"imc: {imc:.2f}")
